@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Random Colour Changer</title>
+</head>
+
+<body>
+
+    <h2>Change Random Colours</h2>
+    <p id="text">Click the button to change the screen to a random colour.</p>
+
+    <button onclick="changeColour()">Change Colour</button>
+
+    <script>
+        function changeColour() {
+            var letters = "0123456789ABCDEF";
+            var colour = "#";
+
+            for (var i = 0; i < 6; i++) {
+                colour += letters[Math.floor(Math.random() * 16)];
+            }
+
+            document.body.style.backgroundColor = colour;
+
+            document.getElementById("text").innerHTML =
+                "You clicked the button! The screen changed to a new colour.";
+        }
+    </script>
+
+</body>
+
+</html>
